@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI小唯</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="phone" aria-label="AI小唯首页">
+      <div class="aurora" aria-hidden="true"></div>
+
+      <header class="nav">
+        <div class="status-bar">
+          <span class="time">9:41</span>
+          <img class="status-icons" src="./assets/status-icons.svg" alt="" />
+        </div>
+        <div class="top-bar">
+          <button class="icon-button action-button" aria-label="返回">
+            <img src="./assets/back-arrow.svg" alt="" />
+          </button>
+          <h1>AI小唯<span aria-hidden="true">✦</span></h1>
+          <div class="nav-actions">
+            <button class="nav-action action-button" aria-label="购物车">
+              <span class="nav-symbol cart-symbol" aria-hidden="true">
+                <img class="cart-body" src="./assets/cart-body.svg" alt="" />
+                <img class="cart-wheels" src="./assets/cart-wheels.svg" alt="" />
+              </span>
+              <span>购物车</span>
+            </button>
+            <button class="nav-action action-button" aria-label="新会话">
+              <span class="nav-symbol new-chat-symbol" aria-hidden="true">
+                <img src="./assets/new-chat-box.svg" alt="" />
+              </span>
+              <span>新会话</span>
+            </button>
+            <button class="nav-action action-button" aria-label="更多">
+              <span class="nav-symbol more-symbol" aria-hidden="true"></span>
+              <span>更多</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="intro">
+          <div class="welcome" aria-hidden="true">welcome</div>
+          <h2>Hey😊，我是AI小唯</h2>
+          <p>蹲唯品会大牌特卖，找我就对啦！</p>
+        </div>
+        <img class="mascot" src="./assets/mascot.png" alt="" />
+
+        <section class="message-card">
+          <div class="card-glow" aria-hidden="true"></div>
+          <h3>已为你整理重要消息</h3>
+          <button class="message-row action-button">
+            <span class="tag dark">订单</span>
+            <span class="message-text">您的包裹已被签收</span>
+            <span class="row-cta">去看看</span>
+          </button>
+          <button class="message-row action-button">
+            <span class="tag pink">优惠</span>
+            <span class="message-text">领<strong>15元</strong>券，去户外撒欢</span>
+            <span class="row-cta">去使用</span>
+          </button>
+        </section>
+      </section>
+
+      <section class="guide">
+        <p>嗨嗨~ 蹲唯品会大牌特卖，找我就对啦！✨</p>
+        <p>想<strong>淘尖货</strong>、<strong>追活动</strong>，还是想<strong>解锁隐藏优惠</strong>？我来帮你深度参谋，买得更精准～</p>
+        <button class="prompt-chip action-button"><span>1</span>帮我找：帮我找一款短帽檐的帽子</button>
+        <button class="prompt-chip action-button"><span>2</span>活动小灵通：我关注的李宁最近有什么活动</button>
+        <button class="prompt-chip action-button"><span>3</span>问优惠：我的60-40元券怎么使用最划算</button>
+      </section>
+
+      <div class="bottom-panel">
+        <div class="quick-actions">
+          <button class="quick-action action-button"><img class="quick-icon" src="./assets/icon-discount.svg" alt="" />问优惠</button>
+          <button class="quick-action action-button">
+            <span class="quick-icon magic-symbol" aria-hidden="true">
+              <img class="magic-star-large" src="./assets/magic-star-large.svg" alt="" />
+              <img class="magic-star-small" src="./assets/magic-star-small.svg" alt="" />
+              <img class="magic-star-mid" src="./assets/magic-star-mid.svg" alt="" />
+              <img class="magic-wand" src="./assets/magic-wand.svg" alt="" />
+            </span>
+            专属推荐
+          </button>
+          <button class="quick-action action-button"><span class="quick-icon activity-symbol" aria-hidden="true"><img src="./assets/icon-activity.svg" alt="" /></span>活动小灵通</button>
+          <button class="quick-action action-button">
+            <span class="quick-icon order-symbol" aria-hidden="true">
+              <img class="order-body" src="./assets/order-body.svg" alt="" />
+              <img class="order-line-1" src="./assets/order-line-1.svg" alt="" />
+              <img class="order-line-2" src="./assets/order-line-2.svg" alt="" />
+            </span>
+            问订单
+          </button>
+          <button class="quick-action action-button"><span class="quick-icon product-symbol" aria-hidden="true"><img src="./assets/icon-product.svg" alt="" /></span>问商品</button>
+        </div>
+        <button class="search-box action-button" aria-label="请输入你的问题">
+          <img class="mic-icon" src="./assets/icon-mic.svg" alt="" />
+          <span class="placeholder">请输入你的问题</span>
+          <img class="expand-icon" src="./assets/icon-expand.svg" alt="" />
+        </button>
+      </div>
+
+      <section class="agreement-bar" aria-label="协议悬浮条">
+        <p>同意<a href="#" class="policy-link">《用户协议》</a>和<a href="#" class="policy-link">《隐私政策》</a>即可使用使用完整服务。</p>
+        <div class="agreement-actions">
+          <button class="secondary agreement-button" data-choice="reject">拒绝</button>
+          <button class="primary agreement-button" data-choice="agree">同意</button>
+        </div>
+      </section>
+
+      <div class="home-indicator" aria-hidden="true"></div>
+      <div class="toast" role="status" aria-live="polite">已完成协议操作</div>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
